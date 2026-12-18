@@ -1,6 +1,6 @@
 * { box-sizing: border-box; }
-body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f1f5f9; color: #0f172a; }
-header { background: #1e3a8a; color: white; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f1f5f9; color: #0004; }
+header { background: #1e3a8a; color: green; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 header h1 { margin: 0 0 4px; font-size: 24px; }
 header p { margin: 0; opacity: 0.9; font-size: 14px; }
 .live { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: bold; margin-right: 6px; }
